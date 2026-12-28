@@ -1,5 +1,7 @@
 # AI Prompt Normalization (Prompt Doctor)
 
+[![CI](https://github.com/harshith1432/AI-Prompt-Normalization/actions/workflows/ci.yml/badge.svg)](https://github.com/harshith1432/AI-Prompt-Normalization/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/python-3.12-blue.svg)
+
 **Prompt Doctor** is an intelligent text processing tool designed to normalize, correct, and enhance user prompts. It utilizes custom data structures and algorithms to handle slang, abbreviations, spelling errors, and grammatical inconsistencies, making it ideal for preprocessing text before it reaches an LLM or search engine.
 
 ## 🚀 Features
